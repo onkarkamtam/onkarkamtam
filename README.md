@@ -1,1 +1,1 @@
-<h3 align="center">💻 I code for fun.</h3>
+<h3 align="center"> I code for fun.</h3>
